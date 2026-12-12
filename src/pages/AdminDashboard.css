@@ -1,0 +1,393 @@
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #080c16;
+  color: #f4f6fc;
+  font-family: Arial, sans-serif;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 5%;
+  background: #101827;
+  border-bottom: 1px solid #263249;
+}
+
+.admin-eyebrow {
+  color: #c7ef24;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.admin-topbar h1 {
+  margin: 8px 0 4px;
+  font-size: 25px;
+}
+
+.admin-topbar p,
+.admin-page-heading p,
+.admin-events-heading p {
+  color: #9aa6ba;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.admin-main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 35px 5%;
+}
+
+.admin-page-heading,
+.admin-events-heading,
+.admin-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-page-heading h2,
+.admin-events-heading h2,
+.admin-form-heading h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.admin-primary-btn,
+.admin-logout,
+.admin-publish-btn {
+  border: none;
+  border-radius: 7px;
+  background: #c7ef24;
+  color: #111707;
+  padding: 12px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-logout {
+  background: transparent;
+  color: #f4f6fc;
+  border: 1px solid #47546b;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.admin-stat {
+  padding: 22px;
+  border: 1px solid #263249;
+  border-radius: 12px;
+  background: #111a2b;
+}
+
+.admin-stat span {
+  color: #a5b0c2;
+  font-size: 13px;
+}
+
+.admin-stat strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 12px;
+  color: #c7ef24;
+}
+
+.admin-events-panel,
+.admin-form-panel {
+  background: #101827;
+  border: 1px solid #263249;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 25px;
+}
+
+.admin-refresh-btn,
+.admin-close-btn {
+  background: transparent;
+  color: #dce4f3;
+  border: 1px solid #39465e;
+  border-radius: 6px;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+.admin-filters {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+
+.admin-filters button {
+  background: #18243a;
+  border: 1px solid #34435c;
+  color: #bdc8d9;
+  padding: 9px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.admin-filters button.active {
+  background: #c7ef24;
+  color: #111707;
+  border-color: #c7ef24;
+  font-weight: bold;
+}
+
+.admin-event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-event-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #2a3850;
+  border-radius: 10px;
+  background: #0b1322;
+}
+
+.admin-event-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.admin-event-info h3 {
+  font-size: 18px;
+  margin: 12px 0 8px;
+}
+
+.admin-event-info > p {
+  color: #aab5c8;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.admin-event-tags,
+.admin-event-meta,
+.admin-event-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-status,
+.admin-lifecycle {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.status-published {
+  background: #183d2b;
+  color: #7af0a7;
+}
+
+.status-draft {
+  background: #40351c;
+  color: #ffd77a;
+}
+
+.status-cancelled {
+  background: #492323;
+  color: #ff9b9b;
+}
+
+.admin-lifecycle {
+  background: #1b2b46;
+  color: #a9c9ff;
+}
+
+.admin-event-meta {
+  color: #9aa6ba;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.admin-event-actions {
+  justify-content: flex-end;
+  max-width: 260px;
+}
+
+.admin-secondary-btn,
+.admin-cancel-btn,
+.admin-delete-btn {
+  padding: 9px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.admin-secondary-btn {
+  background: #1c2b43;
+  border: 1px solid #40516d;
+  color: white;
+}
+
+.admin-cancel-btn {
+  background: #392d1c;
+  border: 1px solid #70552b;
+  color: #ffd28a;
+}
+
+.admin-delete-btn {
+  background: #3d2025;
+  border: 1px solid #71343c;
+  color: #ffaaaa;
+}
+
+.admin-form-panel {
+  margin-bottom: 25px;
+}
+
+.admin-form-heading {
+  margin-bottom: 25px;
+}
+
+.admin-event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.admin-event-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #cbd5e4;
+  font-size: 13px;
+}
+
+.admin-event-form input,
+.admin-event-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #35435a;
+  background: #091221;
+  color: white;
+  font: inherit;
+  outline: none;
+}
+
+.admin-event-form input:focus,
+.admin-event-form textarea:focus {
+  border-color: #c7ef24;
+}
+
+.admin-event-form textarea {
+  resize: vertical;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.admin-form-note {
+  color: #aab5c8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.admin-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.admin-message {
+  padding: 13px 16px;
+  border-radius: 7px;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+.admin-error {
+  background: #3b2025;
+  color: #ffb1b1;
+}
+
+.admin-success {
+  background: #193927;
+  color: #9af0b7;
+}
+
+.admin-empty {
+  padding: 35px 10px;
+  text-align: center;
+  color: #9aa6ba;
+}
+
+@media (max-width: 760px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-event-card {
+    flex-direction: column;
+  }
+
+  .admin-event-actions {
+    max-width: none;
+    justify-content: flex-start;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .admin-topbar {
+    padding: 20px;
+  }
+
+  .admin-main {
+    padding: 24px 16px;
+  }
+
+  .admin-events-panel,
+  .admin-form-panel {
+    padding: 16px;
+  }
+
+  .admin-stat {
+    padding: 15px;
+  }
+}
+.admin-event-description {
+  white-space: pre-line;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}

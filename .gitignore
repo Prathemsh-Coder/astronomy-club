@@ -33,3 +33,6 @@ hershey_*.png
 !public/astroclub/**
 __pycache__/
 *.pyc
+
+# Backend environment secrets
+backend/.env
